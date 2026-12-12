@@ -60,7 +60,7 @@ def update_gtfs():
     for line in stops_file.readlines():
         contents = line.decode('utf-8').split(',')
         id = contents[0]
-        name = contents[1]
+        name = contents[2]
         stop_id_to_name['40_' + id] = name
 
     # get list of stops for each relevant route, copy translations to relevant routes
